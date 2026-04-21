@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fluke Motion Replica</title>
+    <meta
+      name="description"
+      content="A vanilla HTML, CSS, and JavaScript recreation of the Fluke Webflow motion experience."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header" data-animate>
+      <nav class="nav" aria-label="Primary navigation">
+        <a class="logo-link" href="#hero" aria-label="Fluke home">
+          <img
+            src="https://cdn.prod.website-files.com/68ae68d1a017ccf41fd5f812/68be4842b354943c23bcb5be_logo.webp"
+            alt="Fluke"
+            class="logo"
+          />
+        </a>
+        <div class="nav-links">
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#projects">Work</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <button class="menu-button" type="button" aria-label="Open menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </nav>
+    </header>
+
+    <div class="menu-panel" aria-hidden="true">
+      <button class="menu-close" type="button" aria-label="Close menu">close</button>
+      <div class="menu-panel-inner">
+        <div class="menu-links">
+          <a href="#about">About</a>
+          <a href="#services">Service</a>
+          <a href="#projects">Work</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <img
+          src="https://cdn.prod.website-files.com/68ae68d1a017ccf41fd5f812/68ae75d3fcbc489fae9798d1_img8.webp"
+          alt="A window on white wall."
+        />
+      </div>
+    </div>
+
+    <main>
+      <section id="hero" class="section hero-section" aria-labelledby="hero-title">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <h1 id="hero-title" class="hero-title" aria-label="Design that matter">
+              <span class="hero-line-wrap"><span class="hero-line">Design</span></span>
+              <span class="hero-line-wrap hero-accent-line">
+                <span class="hero-accent" aria-hidden="true">
+                  <span></span><span></span><span></span><span></span>
+                </span>
+                <span class="hero-line">that</span>
+              </span>
+              <span class="hero-line-wrap"><span class="hero-line">matter</span></span>
+            </h1>
+            <p class="hero-description">Studio specialized in crafting identities and design strategy.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section about-section" aria-labelledby="about-title" data-section>
+        <div class="container about-layout">
+          <div class="about-copy" data-stagger>
+            <h2 id="about-title" class="sr-only">About Fluke</h2>
+            <div class="about-line">
+              <span>We</span>
+              <span class="inline-image inline-image-wide">
+                <img
+                  src="https://cdn.prod.website-files.com/68ae68d1a017ccf41fd5f812/68b7a6fcc22a8eb9beed44bb_1.webp"
+                  alt="3D rendered flower in lightblue background."
+                  data-parallax
+                />
+                <img
+                  src="https://cdn.prod.website-files.com/68ae68d1a017ccf41fd5f812/68b7a6fd493c862c8d570e8d_2.webp"
+                  alt="Shoes app mockup on smartphone."
+                  data-parallax
+                />
+                <img
+                  src="https://cdn.prod.website-files.com/68ae68d1a017ccf41fd5f812/68b7a83c438727240e53a84b_5.jpg"
+                  alt="Green headset and green mug on green background."
+                  data-parallax
+                />
+              </span>
+              <span>are a creative</span>
+            </div>
+            <div class="about-line">
+              <span>studio</span>
+              <span class="arrow-badge" aria-hidden="true">↗</span>
+              <span>dedicated</span>
+            </div>
+            <div class="about-line">
+              <span>to craft a</span>
+              <a class="button button-dark" href="#contact">Work with us</a>
+              <span>solution</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="services" class="section services-section" aria-labelledby="services-title" data-section>
+        <div class="container services-grid">
+          <div class="section-kicker" data-stagger>
+            <p>01.</p>
+            <h2 id="services-title">Ensuring impactful experiences that drive growth and success.</h2>
+          </div>
+          <div class="service-list" data-stagger>
+            <article class="service-card hover-card">
+              <span>01.</span>
+              <h3>Advertising</h3>
+              <img
+                src="https://cdn.prod.website-files.com/68ae68d1a017ccf41fd5f812/68b7abb1dc9797d92e7aae3f_img6.webp"
+                alt="Skateboards on the floor."
+                data-parallax
+              />
+            </article>
+            <article class="service-card hover-card">
+              <span>02.</span>
+              <h3>Graphic</h3>
+              <img
+                src="https://cdn.prod.website-files.com/68ae68d1a017ccf41fd5f812/68aea452324447dec982d6b3_img9.webp"
+                alt="Man in neon light style photography."
+                data-parallax
+              />
+            </article>
+            <article class="service-card hover-card">
+              <span>03.</span>
+              <h3>Branding</h3>
+              <img
+                src="https://cdn.prod.website-files.com/68ae68d1a017ccf41fd5f812/68b53ed5e0ae8eda7ac7e424_img17.webp"
+                alt="White shoes displayed on white background."
+                data-parallax
+              />
+            </article>
+            <article class="service-card hover-card">
+              <span>04.</span>
+              <h3>Website</h3>
+              <img
+                src="https://cdn.prod.website-files.com/68ae68d1a017ccf41fd5f812/68b53ed5e0ae8eda7ac7e41b_img16.webp"
+                alt="Rocky mound covered with a white mist."
+                data-parallax
+              />
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section projects-section" aria-labelledby="projects-title" data-section>
+        <div class="container projects-layout">
+          <div class="projects-copy" data-stagger>
+            <p class="eyebrow">Discover.</p>
+            <h2 id="projects-title">Our work</h2>
+            <p>We introduce methodologies, processes, and learnings to drive digital innovation projects.</p>
+          </div>
+          <div class="project-loop" aria-label="Featured project cards">
+            <article class="project-card hover-card">
+              <img
+                src="https://cdn.prod.website-files.com/68ae68d1a017ccf41fd5f812/68b7abb21fca2720f8edf53e_m4.webp"
+                alt="Laptop mockup with yellow screen."
+              />
+              <div>
+                <h3>Freight Line</h3>
+                <p>Website design</p>
+              </div>
+            </article>
+            <article class="project-card hover-card">
+              <img
+                src="https://cdn.prod.website-files.com/68ae68d1a017ccf41fd5f812/68b7abb0fe820b5e5e3b2313_m2.webp"
+                alt="Mockup of white and yellow boxes."
+              />
+              <div>
+                <h3>Helvetica</h3>
+                <p>Ads Direction</p>
+              </div>
+            </article>
+            <article class="project-card hover-card">
+              <img
+                src="https://cdn.prod.website-files.com/68ae68d1a017ccf41fd5f812/68b7abb12d1cf332d8e24e8c_m3.webp"
+                alt="Phone mockup with yellow screen."
+              />
+              <div>
+                <h3>Marginal</h3>
+                <p>Brand Identity</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="stats" class="section stats-section" aria-labelledby="stats-title" data-section>
+        <div class="container stats-layout">
+          <div class="stats-intro" data-stagger>
+            <h2 id="stats-title">Why client choose us</h2>
+            <p>
+              We provide tailored solutions built on creativity, precision, and trust, ensuring quality results
+              and a smooth experience every step of the way.
+            </p>
+          </div>
+          <div class="stats-grid" data-stagger>
+            <article class="stat-card hover-card">
+              <div class="stat-number"><span class="counter" data-value="92">0</span><span>%</span></div>
+              <p>Client satisfaction rate, fostering long-term relationships and repeat business</p>
+            </article>
+            <article class="stat-card hover-card avatar-stat">
+              <div class="avatars" aria-hidden="true">
+                <img src="https://cdn.prod.website-files.com/68ae68d1a017ccf41fd5f812/68b7b5089b73540c4eb9c2d6_image3.webp" alt="" />
+                <img src="https://cdn.prod.website-files.com/68ae68d1a017ccf41fd5f812/68b7b5089ff529654b16eb90_image1.webp" alt="" />
+                <img src="https://cdn.prod.website-files.com/68ae68d1a017ccf41fd5f812/68b7b508ab9d8f2ecc7a4d5c_image4.webp" alt="" />
+                <img src="https://cdn.prod.website-files.com/68ae68d1a017ccf41fd5f812/68b7b508dc9797d92e7c495f_image2.webp" alt="" />
+              </div>
+              <div class="stat-number"><span class="counter" data-value="100">0</span><span>+</span></div>
+              <p>Active users experiencing our design every day via products we made</p>
+            </article>
+            <article class="stat-card hover-card">
+              <div class="stat-number"><span class="counter" data-value="30">0</span><span>K</span></div>
+              <p>Delivered a high-quality project with exceptional attention to detail</p>
+            </article>
+            <article class="stat-card stat-card-dark hover-card">
+              <p>We deliver creative solutions with quality results that make an impact.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="testimonials"
+        class="section testimonials-section"
+        aria-labelledby="testimonials-title"
+        data-section
+      >
+        <div class="container testimonials-layout">
+          <h2 id="testimonials-title" data-stagger>Testimonials from our clients.</h2>
+          <div class="testimonial-stack" data-stagger>
+            <article class="testimonial-card hover-card">
+              <img
+                class="testimonial-photo"
+                src="https://cdn.prod.website-files.com/68ae68d1a017ccf41fd5f812/68b50fad5b2139addb27ab26_p4.webp"
+                alt="Man in yellow background."
+              />
+              <div class="rating">★★★★<span>★</span> (4,5/5)</div>
+              <h3>- Great design</h3>
+              <p>"Working with this team was effortless. They understood our vision and delivered designs that exceeded expectations."</p>
+              <footer>Manuel Emano <span>Leader of Wob.</span></footer>
+            </article>
+            <article class="testimonial-card hover-card">
+              <img
+                class="testimonial-photo"
+                src="https://cdn.prod.website-files.com/68ae68d1a017ccf41fd5f812/68b50fad5b2139addb27ab24_p1.webp"
+                alt="Man in blue background."
+              />
+              <div class="rating">★★★★<span>★</span> (4,5/5)</div>
+              <h3>- Fast Result</h3>
+              <p>"They brought clarity to our ideas and turned them into something tangible. The process felt collaborative and smooth."</p>
+              <footer>Michael Blanket <span>CEO of Warden.</span></footer>
+            </article>
+            <article class="testimonial-card hover-card">
+              <img
+                class="testimonial-photo"
+                src="https://cdn.prod.website-files.com/68ae68d1a017ccf41fd5f812/68b50fad5b2139addb27ab25_p2.webp"
+                alt="Man in green background."
+              />
+              <div class="rating">★★★★<span>★</span> (4,5/5)</div>
+              <h3>- Awesome Work</h3>
+              <p>"Professional, detail-oriented, and genuinely invested in our success. We couldn't have asked for a better partner."</p>
+              <footer>Andrew Smith <span>Owner of Ajay.</span></footer>
+            </article>
+            <article class="testimonial-card hover-card">
+              <img
+                class="testimonial-photo"
+                src="https://cdn.prod.website-files.com/68ae68d1a017ccf41fd5f812/68b50fad5b2139addb27ab27_p3.webp"
+                alt="Man in red background."
+              />
+              <div class="rating">★★★★<span>★</span> (4,5/5)</div>
+              <h3>- Best Team</h3>
+              <p>"What impressed us most was their ability to listen and then deliver creative solutions that truly fit our goals."</p>
+              <footer>Carl Jackson <span>Owner of Vee.</span></footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section cta-section" aria-labelledby="contact-title" data-section>
+        <div class="container cta-layout" data-stagger>
+          <h2 id="contact-title">Let's begin the project</h2>
+          <button class="button button-light contact-open" type="button">Work with us</button>
+        </div>
+      </section>
+    </main>
+
+    <div class="contact-modal" aria-hidden="true">
+      <div class="contact-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <button class="contact-close" type="button">close</button>
+        <form class="contact-form">
+          <div class="form-step form-step-active" data-step="1">
+            <h2 id="modal-title">What can we do for you?</h2>
+            <div class="choice-grid">
+              <button type="button" data-next>Consulting</button>
+              <button type="button" data-next>Project</button>
+            </div>
+          </div>
+          <div class="form-step" data-step="2">
+            <h2>What service do you need?</h2>
+            <div class="choice-grid choice-grid-wide">
+              <button type="button" data-next>Website</button>
+              <button type="button" data-next>Branding</button>
+              <button type="button" data-next>UI / UX</button>
+              <button type="button" data-next>Development</button>
+            </div>
+            <button class="form-back" type="button" data-back>arrow_back</button>
+          </div>
+          <div class="form-step" data-step="3">
+            <h2>Fill out the form and we'll get back to you soon</h2>
+            <input type="text" name="name" placeholder="Your Name..." />
+            <input type="email" name="email" placeholder="Your Email..." required />
+            <textarea name="details" placeholder="Project Detail..."></textarea>
+            <button class="button button-dark" type="submit">Submit</button>
+            <button class="form-back" type="button" data-back>arrow_back</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <div class="container footer-layout">
+        <img
+          src="https://cdn.prod.website-files.com/68ae68d1a017ccf41fd5f812/68be4842b354943c23bcb5be_logo.webp"
+          alt="Fluke"
+          class="footer-logo"
+        />
+        <div class="footer-columns">
+          <div>
+            <a href="#hero">Home</a>
+            <a href="#about">About</a>
+            <a href="#projects">Work</a>
+            <a href="#testimonials">Testimonial</a>
+          </div>
+          <div>
+            <a href="#">Style Guide</a>
+            <a href="#">Licenses</a>
+            <a href="#">Changelog</a>
+            <a href="#">Instruction</a>
+          </div>
+          <div>
+            <span>(555) 123-4567</span>
+            <span>info@yoursite.com</span>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>Fluke | Design by Kitpro Studio</p>
+          <p>Powered by Webflow</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/lenis@1.3.1/dist/lenis.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
